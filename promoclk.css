@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #001f3f;
+    color: #ffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.timerDisplay{
+    height: 180px;
+    width:180px;
+    border-radius: 50%;
+    background: #2d2d2d;
+     display: flex;
+     align-items: center;
+    justify-content: center;
+    align-content: center;
+    margin: 10px;
+}
+#heading{
+    font-size:xx-large;
+    font-weight: bolder;
+    color: #ffd700;
+    margin: 10px;
+}
+#para{
+    font-size: larger;
+    font-weight: bolder;
+}
+
+.buttons{
+    height: auto;
+    width: auto;
+    display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px;
+}
+.start{
+    height:50px;
+    width: 85px;
+    background: #28a745;
+    border-radius: 10px ;
+    margin: 5px;
+
+
+}
+.pause{
+    height:50px ;
+    width: 85px;
+    background: #dc3545;
+    border-radius: 10px ;
+    margin: 5px;
+
+
+}
+.resume{
+    height:50px ;
+    width: 85px;
+    background: #6f42c1;
+    border-radius: 10px ;
+    margin: 5px;
+
+
+}
+.reset{
+    height:50px ;
+    width: 85px;
+    background: #fd7e14;
+    border-radius: 10px ;
+    margin: 5px;
+
+
+}
+.btn{
+    width: 85px;
+    height: 50px;
+    border: none;
+    transition: 0.3s;
+    border-radius: 8px;
+} 
+.btn:hover{
+    transform: translate(5px);
+    cursor: pointer;
+}
